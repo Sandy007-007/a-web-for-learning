@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "email": "zhanglei001@51talk.com",
+    "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "role": "super_admin",
+    "created_at": "2025-09-11T07:40:42.452Z"
+  },
+  {
+    "id": 2,
+    "email": "admin@example.com",
+    "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "role": "super_admin",
+    "created_at": "2025-09-11T07:40:42.456Z"
+  }
+]
